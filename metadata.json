@@ -1,0 +1,5 @@
+{
+  "name": "Flipping Trend Forecaster",
+  "description": "Un'app per analizzare il mercato e trovare opportunità di compravendita (flipping) basate su budget, settori e tempistiche.",
+  "requestFramePermissions": []
+}
